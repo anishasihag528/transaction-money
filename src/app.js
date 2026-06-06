@@ -12,6 +12,10 @@ const app = express();
 app.use(express.json());
 app.use(cookieParser());
 
+app.get("/",(req,res)=>{
+    res.send("backend service is up and running")
+})
+
 //use routes
 app.use("/api/auth", authrouter)
 app.use("/api/accounts",accountrouter)
